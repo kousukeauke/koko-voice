@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>やさしいチャット</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div class="chat-container">
+    <header>
+      <h2>🌸 やさしいチャット</h2>
+      <div id="roomInfo"></div>
+    </header>
+    <aside>
+      <h3>参加者</h3>
+      <ul id="userList"></ul>
+    </aside>
+    <main>
+      <div id="messages"></div>
+      <div class="input-box">
+        <input id="msgInput" placeholder="メッセージを入力..." />
+        <button id="sendBtn">送信</button>
+      </div>
+      <button id="callBtn">音声通話開始</button>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
